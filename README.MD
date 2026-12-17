@@ -13,7 +13,7 @@ Solveur en Python pour les **systèmes d'argumentation abstraits** `F = <A, R>`,
 | Fichier | Description |
 |---|---|
 | `Rcr.py` | Solveur : classe `Sa` (système d'argumentation) et `main()` pour la ligne de commande |
-| `MOUGAMADOU_PONNAMPALAM.pdf` | Rapport du projet (algorithmes, implémentation, tests) |
+
 
 ## Format du fichier d'entrée
 
